@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Course data / generated outputs (not tracked)
+*.zip
+*.csv
+results/
+submission_*.csv
+
+# macOS
+.DS_Store
