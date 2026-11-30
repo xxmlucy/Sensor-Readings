@@ -13,7 +13,7 @@ Cleaning a month of messy UC Berkeley building-sensor data in PostgreSQL: outlie
 
 ## Overview
 
-A data-transformation project in SQL, built as Project 3 for UC Berkeley's Data 101 (Data Engineering), Fall 2022. The `ucb_buildings` database holds one month of readings from sensors in UC Berkeley buildings. The full dataset covers billions of readings over a decade. Like most real-world data, it is messy: there are ambiguous foreign keys, wild sensor outliers, inconsistent unit labels, OCR-garbled location names, and missing readings. Working entirely in PostgreSQL, the notebook validates the schema and then builds a chain of views that cleans the data.
+A data-transformation project in SQL, built as Project 3 for UC Berkeley's Data 101 (Data Engineering). The `ucb_buildings` database holds one month of readings from sensors in UC Berkeley buildings. The full dataset covers billions of readings over a decade. Like most real-world data, it is messy: there are ambiguous foreign keys, wild sensor outliers, inconsistent unit labels, OCR-garbled location names, and missing readings. Working entirely in PostgreSQL, the notebook validates the schema and then builds a chain of views that cleans the data.
 
 ## Highlights
 
@@ -88,4 +88,4 @@ PostgreSQL (window functions, CTEs, `LATERAL`, `generate_series`, ordered-set ag
 
 ## Acknowledgments
 
-Built for **UC Berkeley Data 101: Data Engineering** (Fall 2022) as an individual project. The project skeleton, questions, sensor database, and autograder tests were provided by the course staff. The interpolation in Q4c adapts the course's lecture code. I wrote the SQL queries and the written answers.
+Built for **UC Berkeley Data 101: Data Engineering** as an individual project. The project skeleton, questions, sensor database, and autograder tests were provided by the course staff. The interpolation in Q4c adapts the course's lecture code. I wrote the SQL queries and the written answers.
